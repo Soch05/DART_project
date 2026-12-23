@@ -16,3 +16,4 @@ verification/
 *.pt
 resultats.csv
 800/
+.DS_Store
