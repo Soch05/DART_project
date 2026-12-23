@@ -1,0 +1,21 @@
+[project]
+name = "dart-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy<2",
+    "opencv-python>=4.11.0.86",
+    "pandas>=2.3.3",
+    "torch==2.2.2",
+    "torchvision==0.17.2",
+    "ultralytics>=8.4.254",
+]
+
+[dependency-groups]
+dev = [
+    "cbor2<6",
+    "modal>=1.7.1",
+]
